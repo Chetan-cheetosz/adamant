@@ -1,28 +1,6 @@
 {
-  "name": "adamant",
-  "version": "0.1.0",
-  "private": true,
-  "description": "Self-healing codebase AI agent for developers",
-  "license": "MIT",
   "author": "Aditya Vaish",
-  "main": "electron/main/dist/index.js",
-  "engines": {
-    "node": ">=22.12.0"
-  },
-  "scripts": {
-    "dev": "node scripts/dev.mjs",
-    "build": "pnpm --filter @adamant/shared typecheck && pnpm -r --parallel build",
-    "typecheck": "pnpm -r --parallel typecheck && tsc --noEmit -p tests/tsconfig.json",
-    "test": "node --experimental-strip-types --test tests/api/*.test.ts tests/agent/*.test.ts tests/sandbox/*.test.ts tests/db/*.test.ts tests/worker/*.test.ts tests/electron/*.test.ts",
-    "lint": "eslint .",
-    "lint:fix": "eslint . --fix",
-    "format": "prettier --write .",
-    "format:check": "prettier --check .",
-    "start": "pnpm build && electron .",
-    "package": "pnpm build && electron-builder --config electron-builder.yml",
-    "package:dir": "pnpm build && electron-builder --config electron-builder.yml --dir",
-    "clean": "rm -rf release electron/*/dist electron/*/*.tsbuildinfo"
-  },
+  "description": "Self-healing codebase AI agent for developers",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^24.13.5",
@@ -36,5 +14,32 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.70.0",
     "vite": "^8.3.0"
-  }
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "license": "MIT",
+  "main": "electron/main/dist/index.js",
+  "name": "adamant",
+  "pnpm": {
+    "overrides": {
+      "zod": "4.6.6"
+    }
+  },
+  "private": true,
+  "scripts": {
+    "build": "pnpm --filter @adamant/shared typecheck && pnpm -r --parallel build",
+    "clean": "rm -rf release electron/*/dist electron/*/*.tsbuildinfo",
+    "dev": "node scripts/dev.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "package": "pnpm build && electron-builder --config electron-builder.yml",
+    "package:dir": "pnpm build && electron-builder --config electron-builder.yml --dir",
+    "start": "pnpm build && electron .",
+    "test": "node --experimental-strip-types --test tests/api/*.test.ts tests/agent/*.test.ts tests/sandbox/*.test.ts tests/db/*.test.ts tests/worker/*.test.ts tests/electron/*.test.ts",
+    "typecheck": "pnpm -r --parallel typecheck && tsc --noEmit -p tests/tsconfig.json"
+  },
+  "version": "0.1.0"
 }
