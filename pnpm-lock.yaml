@@ -15,8 +15,8 @@ importers:
         specifier: ^24.13.5
         version: 24.13.5
       electron:
-        specifier: ^44.4.1
-        version: 44.4.1
+        specifier: ^44.9.1
+        version: 44.9.1
       electron-builder:
         specifier: ^26.15.3
         version: 26.15.3(electron-builder-squirrel-windows@26.15.3)
@@ -88,16 +88,16 @@ importers:
         version: 2.1.1(hono@4.13.8)
       '@langchain/core':
         specifier: ^1.2.12
-        version: 1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5))
+        version: 1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5))
       '@langchain/langgraph':
         specifier: ^1.4.17
-        version: 1.4.17(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5)))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
+        version: 1.4.17(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5)))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)
       '@langchain/langgraph-checkpoint':
         specifier: ^1.1.5
-        version: 1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5)))
+        version: 1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5)))
       '@langchain/langgraph-checkpoint-postgres':
         specifier: ^1.0.5
-        version: 1.0.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5)))(@langchain/langgraph-checkpoint@1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5))))
+        version: 1.0.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5)))(@langchain/langgraph-checkpoint@1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5))))
       drizzle-orm:
         specifier: ^0.45.3
         version: 0.45.3(@types/pg@8.23.1)(pg@8.23.0)
@@ -109,7 +109,7 @@ importers:
         version: 4.13.8
       openai:
         specifier: ^7.23.0
-        version: 7.23.0(undici@7.29.1)(zod@4.6.5)
+        version: 7.23.0(undici@7.30.5)(zod@4.6.5)
       pg:
         specifier: ^8.23.0
         version: 8.23.0
@@ -125,13 +125,13 @@ importers:
     dependencies:
       '@langchain/langgraph-checkpoint':
         specifier: ^1.1.5
-        version: 1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5)))
+        version: 1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5)))
       drizzle-orm:
         specifier: ^0.45.3
         version: 0.45.3(@types/pg@8.23.1)(pg@8.23.0)
       openai:
         specifier: ^7.23.0
-        version: 7.23.0(undici@7.29.1)(zod@4.6.5)
+        version: 7.23.0(undici@7.30.5)(zod@4.6.5)
 
 packages:
 
@@ -214,8 +214,8 @@ packages:
   '@drizzle-team/brocli@0.10.2':
     resolution: {integrity: sha512-z33Il7l5dKjUgGULTqBsQBQwckHh5AbIuxhdsIxDDiZAzBOrZO6q9ogcWC65kU382AfynTfgNumVcNIjuIua6w==}
 
-  '@electron-internal/extract-zip@1.0.5':
-    resolution: {integrity: sha512-+bqFCP98pLI0Tt0XQo1TmlXtwjWchISndDOxCkEcIuUgXWpBnLyRI+2DU+mesvnMMX6L1XDqYNA0lXNDHd/yiA==}
+  '@electron-internal/extract-zip@1.0.11':
+    resolution: {integrity: sha512-CJnEAEpghOV29cBCQCLUptZOwW4ttzFuSvGsRHwSbbSb03C/mo5crmt8Q3dpS1AC2L/KtYS3I1R+DSAHaUzZjA==}
     engines: {node: '>=22.12.0'}
 
   '@electron/asar@3.4.1':
@@ -231,8 +231,8 @@ packages:
     resolution: {integrity: sha512-F+nKc0xW+kVbBRhFzaMgPy3KwmuNTYX1fx6+FxxoSnNgwYX6LD7AKBTWkU0MQ6IBoe7dz069CNkR673sPAgkCQ==}
     engines: {node: '>=14'}
 
-  '@electron/get@5.1.0':
-    resolution: {integrity: sha512-3kSBtG8ObcTVfXanm5vVJ6UnBLEVmVsRk1M+vGqCuMBV+XLCbJYuWQful+yIy0GQDsSlK0kHEriEHn7SPk4EnA==}
+  '@electron/get@5.1.1':
+    resolution: {integrity: sha512-OC6XSVNXlxkG03eeyr24PwAn+omERyFlZVrUPkmtpgcqmF2WKdR3/Z7kNQG7r//wUNYVw34VtECQfFq2/vwTjg==}
     engines: {node: '>=22.12.0'}
 
   '@electron/notarize@2.5.0':
@@ -1649,8 +1649,8 @@ packages:
     resolution: {integrity: sha512-bO3y10YikuUwUuDUQRM4KfwNkKhnpVO7IPdbsrejwN9/AABJzzTQ4GeHwyzNSrVO+tEH3/Np255a3sVZpZDjvg==}
     engines: {node: '>=8.0.0'}
 
-  electron@44.4.1:
-    resolution: {integrity: sha512-gXJarQ2Utfn8G6bp/IqLXvckOSCtrxPWjFqQaqm02Gf4zYn1aP+RN9PKimoLH/DMqjKLfBrNC4C4CviPv0cXnQ==}
+  electron@44.9.1:
+    resolution: {integrity: sha512-x/tECFFDa2OFNjMObFH0EGKWrCnFZPOR1wP2iMIVt0STecGl8FmDXdaiaryY0kf8mtw9kSLP2yK8dfdaWkfDmw==}
     engines: {node: '>= 22.12.0'}
     hasBin: true
 
@@ -2659,6 +2659,11 @@ packages:
     engines: {node: '>=10'}
     hasBin: true
 
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
+    engines: {node: '>=10'}
+    hasBin: true
+
   serialize-error@7.0.1:
     resolution: {integrity: sha512-8I8TjW5KMOKsZQTvoxjuSIa7foAwPWGOts+6o7sgjz41/qMD9VQHEDxi6PBvK2l0MXUmqZyNpUK+T2tQaaElvw==}
     engines: {node: '>=10'}
@@ -2794,8 +2799,8 @@ packages:
     resolution: {integrity: sha512-zWpdTVD54H48CIybL0rWQ3ukpb9d23wM7eH5RtfdmeP70cWHNjtfo7P4vZX+5CoDcO53J4Pu5uXp7lNfjc6DRA==}
     engines: {node: '>=18.17'}
 
-  undici@7.29.1:
-    resolution: {integrity: sha512-RYONW2MeafgYlkVOKYKkA/Ag7BmXqgIWCa8t1m0JcxrQg9pI9lEqRhAOruOBCbAohOa/gkCF+iPi9hrgvTzu6Q==}
+  undici@7.30.5:
+    resolution: {integrity: sha512-i3Q7zyqV+qOwVSWUtILr0mXTQt0oUevFobbyCKiQ2MZKgYufbel4+RtdTcfvFt89g0kIaLkTzuYsNZNrUNnwHA==}
     engines: {node: '>=20.18.1'}
 
   universalify@0.1.2:
@@ -3100,7 +3105,7 @@ snapshots:
 
   '@drizzle-team/brocli@0.10.2': {}
 
-  '@electron-internal/extract-zip@1.0.5': {}
+  '@electron-internal/extract-zip@1.0.11': {}
 
   '@electron/asar@3.4.1':
     dependencies:
@@ -3128,16 +3133,16 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@electron/get@5.1.0':
+  '@electron/get@5.1.1':
     dependencies:
       debug: 4.4.3
       env-paths: 3.0.0
-      graceful-fs: 4.2.11
+      graceful-fs: 4.2.12
       progress: 2.0.3
-      semver: 7.8.5
+      semver: 7.8.6
       sumchecker: 3.0.1
     optionalDependencies:
-      undici: 7.29.1
+      undici: 7.30.5
     transitivePeerDependencies:
       - supports-color
 
@@ -3529,12 +3534,12 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5))':
+  '@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5))':
     dependencies:
       '@cfworker/json-schema': 4.1.1
       '@standard-schema/spec': 1.1.0
       js-tiktoken: 1.0.21
-      langsmith: 0.10.5(openai@7.23.0(undici@7.29.1)(zod@4.6.5))
+      langsmith: 0.10.5(openai@7.23.0(undici@7.30.5)(zod@4.6.5))
       mustache: 4.2.0
       p-queue: 6.6.2
       zod: 4.6.5
@@ -3545,21 +3550,21 @@ snapshots:
       - openai
       - ws
 
-  '@langchain/langgraph-checkpoint-postgres@1.0.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5)))(@langchain/langgraph-checkpoint@1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5))))':
+  '@langchain/langgraph-checkpoint-postgres@1.0.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5)))(@langchain/langgraph-checkpoint@1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5))))':
     dependencies:
-      '@langchain/core': 1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5))
-      '@langchain/langgraph-checkpoint': 1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5)))
+      '@langchain/core': 1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5))
+      '@langchain/langgraph-checkpoint': 1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5)))
       pg: 8.23.0
     transitivePeerDependencies:
       - pg-native
 
-  '@langchain/langgraph-checkpoint@1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5)))':
+  '@langchain/langgraph-checkpoint@1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5)))':
     dependencies:
-      '@langchain/core': 1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5))
+      '@langchain/core': 1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5))
 
-  '@langchain/langgraph-sdk@1.11.2(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5)))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
+  '@langchain/langgraph-sdk@1.11.2(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5)))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
     dependencies:
-      '@langchain/core': 1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5))
+      '@langchain/core': 1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5))
       '@langchain/protocol': 0.0.19
       '@types/json-schema': 7.0.15
       p-queue: 9.3.3
@@ -3568,11 +3573,11 @@ snapshots:
       react: 19.3.0
       react-dom: 19.3.0(react@19.3.0)
 
-  '@langchain/langgraph@1.4.17(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5)))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)':
+  '@langchain/langgraph@1.4.17(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5)))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(zod@4.6.5)':
     dependencies:
-      '@langchain/core': 1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5))
-      '@langchain/langgraph-checkpoint': 1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5)))
-      '@langchain/langgraph-sdk': 1.11.2(@langchain/core@1.2.12(openai@7.23.0(undici@7.29.1)(zod@4.6.5)))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
+      '@langchain/core': 1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5))
+      '@langchain/langgraph-checkpoint': 1.1.5(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5)))
+      '@langchain/langgraph-sdk': 1.11.2(@langchain/core@1.2.12(openai@7.23.0(undici@7.30.5)(zod@4.6.5)))(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@langchain/protocol': 0.0.19
       '@standard-schema/spec': 1.1.0
       zod: 4.6.5
@@ -3774,7 +3779,7 @@ snapshots:
 
   '@types/interpret@1.1.4':
     dependencies:
-      '@types/node': 24.13.5
+      '@types/node': 22.20.4
 
   '@types/json-schema@7.0.15': {}
 
@@ -4298,10 +4303,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  electron@44.4.1:
+  electron@44.9.1:
     dependencies:
-      '@electron-internal/extract-zip': 1.0.5
-      '@electron/get': 5.1.0
+      '@electron-internal/extract-zip': 1.0.11
+      '@electron/get': 5.1.1
       '@types/node': 24.13.5
     transitivePeerDependencies:
       - supports-color
@@ -4871,11 +4876,11 @@ snapshots:
     dependencies:
       '@keyv/serialize': 1.1.1
 
-  langsmith@0.10.5(openai@7.23.0(undici@7.29.1)(zod@4.6.5)):
+  langsmith@0.10.5(openai@7.23.0(undici@7.30.5)(zod@4.6.5)):
     dependencies:
       p-queue: 6.6.2
     optionalDependencies:
-      openai: 7.23.0(undici@7.29.1)(zod@4.6.5)
+      openai: 7.23.0(undici@7.30.5)(zod@4.6.5)
 
   lazy-val@1.0.5: {}
 
@@ -5047,9 +5052,9 @@ snapshots:
     dependencies:
       wrappy: 1.0.2
 
-  openai@7.23.0(undici@7.29.1)(zod@4.6.5):
+  openai@7.23.0(undici@7.30.5)(zod@4.6.5):
     optionalDependencies:
-      undici: 7.29.1
+      undici: 7.30.5
       zod: 4.6.5
 
   optionator@0.9.4:
@@ -5351,6 +5356,8 @@ snapshots:
 
   semver@7.8.5: {}
 
+  semver@7.8.6: {}
+
   serialize-error@7.0.1:
     dependencies:
       type-fest: 0.13.1
@@ -5486,7 +5493,7 @@ snapshots:
 
   undici@6.28.1: {}
 
-  undici@7.29.1:
+  undici@7.30.5:
     optional: true
 
   universalify@0.1.2: {}
